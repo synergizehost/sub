@@ -1,6 +1,6 @@
 # Sub by Synergize
 
-Apply for HTML hosting through a GitHub pull request.
+Host your HTML page at **you.click.gt.tc**. Apply through a GitHub pull request.
 
 [Sub](https://sub.synergize.co/) · [Synergize](https://se.synergize.co/)
 
@@ -25,7 +25,7 @@ Apply for HTML hosting through a GitHub pull request.
 | Field | Value |
 | --- | --- |
 | `name` | Your site's name |
-| `subdomain` | The subdomain you want to request |
+| `subdomain` | Enter only your chosen name. For example, `example` gives you `example.click.gt.tc`. |
 | `file` | The name of the HTML file you upload |
 
 This repository is public. Keep passwords, API keys and private information out of both files.
