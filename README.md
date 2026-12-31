@@ -1,49 +1,31 @@
 # Sub by Synergize
 
-Apply to host a single HTML page by opening a pull request with two files.
+Apply for HTML hosting through a GitHub pull request.
 
-[Sub](https://sub.synergize.co/) · [Synergize](https://se.synergize.co/) · [Download the JSON template](https://sub.synergize.co/example.json)
+[Sub](https://sub.synergize.co/) · [Synergize](https://se.synergize.co/)
 
-## Apply on GitHub
+## Apply
 
-1. [Fork this repository](https://github.com/synergizelabs/sub/fork).
-2. Pick a subdomain and check the `sites/` folder and [open pull requests](https://github.com/synergizelabs/sub/pulls) for the same name.
-3. In your fork, choose **Add file → Create new file**. Enter `sites/my-portfolio/site.json`, replacing `my-portfolio` with your chosen subdomain.
-4. Paste the JSON below, edit the values and commit the file.
-5. Open the folder you just created. Choose **Add file → Upload files**, upload your `index.html` and commit it to the same branch.
-6. Select **Contribute → Open pull request**. Check that only your two files are included, then submit the request.
+1. [Fork the repository](https://github.com/synergizehost/sub/fork).
+2. In your fork, open the `domain/` directory and create a new JSON file. Use [domain/ct.json](https://github.com/synergizehost/sub/blob/main/domain/ct.json) as your template. Leave the original file unchanged.
+3. Replace the example values with your site name, requested subdomain and HTML filename.
+4. Upload your HTML file to the same branch. Make sure its filename matches the `file` value exactly.
+5. Open a pull request with both files and check back for feedback.
 
-## Example application
-
-```text
-sites/
-└── my-portfolio/
-    ├── site.json
-    └── index.html
-```
-
-### site.json
+## JSON template
 
 ```json
 {
-  "name": "My Portfolio",
-  "subdomain": "my-portfolio",
+  "name": "example",
+  "subdomain": "example",
   "file": "index.html"
 }
 ```
 
-| Field | What to enter |
+| Field | Value |
 | --- | --- |
-| `name` | The display name of your site. |
-| `subdomain` | The folder name only, without a domain or URL. Use 1–63 lowercase letters, digits or hyphens. Start and end with a letter or digit. |
-| `file` | Keep this as `index.html`. It must match your uploaded filename exactly. |
+| `name` | Your site's name |
+| `subdomain` | The subdomain you want to request |
+| `file` | The name of the HTML file you upload |
 
-### index.html
-
-Put your CSS and JavaScript inside the HTML file. Open it in a browser before submitting and check that images and links work without files on your computer.
-
-**Your submission is public.** Keep passwords, API keys and private information out of both files.
-
-## After you apply
-
-Watch your pull request for feedback from Synergize. If a reviewer requests changes, commit them to the same branch to update your existing request. Submitting a pull request does not automatically publish your site.
+This repository is public. Keep passwords, API keys and private information out of both files.
