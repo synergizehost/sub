@@ -1,6 +1,6 @@
 # Sub by Synergize
 
-Host your HTML page in a subdirectory on one of seven domains. For example, choosing `smp.rf.gd` and the folder `lifesteal` gives you `https://smp.rf.gd/lifesteal/`. Apply through a GitHub pull request.
+Host your HTML page in a subdirectory on one of eight domains. For example, choosing `smp.rf.gd` and the folder `lifesteal` gives you `https://smp.rf.gd/lifesteal/`. Apply through a GitHub pull request.
 
 [Sub](https://sub.synergize.co/) · [Synergize](https://se.synergize.co/)
 
@@ -12,6 +12,7 @@ Host your HTML page in a subdirectory on one of seven domains. For example, choo
 | `sub.nfy.fyi` | `sub.nfy.fyi/example/` |
 | `io.nfy.fyi` | `io.nfy.fyi/example/` |
 | `itsmy.nichesite.org` | `itsmy.nichesite.org/example/` |
+| `my-really.great-site.net` | `my-really.great-site.net/example/` |
 
 ## Minecraft SMP websites
 
