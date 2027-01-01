@@ -1,5 +1,6 @@
 {
   "name": "example",
   "subdomain": "example",
+  "domain": "click.gt.tc",
   "file": "index.html"
 }
