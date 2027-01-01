@@ -1,10 +1,10 @@
 # Sub by Synergize
 
-Host your HTML page on one of four domains. Apply through a GitHub pull request.
+Host your HTML page on one of seven domains. Apply through a GitHub pull request.
 
 [Sub](https://sub.synergize.co/) · [Synergize](https://se.synergize.co/)
 
-## Choose a domain
+## General websites
 
 | `domain` value | Address with `subdomain` set to `example` |
 | --- | --- |
@@ -12,6 +12,16 @@ Host your HTML page on one of four domains. Apply through a GitHub pull request.
 | `sub.nfy.fyi` | `example.sub.nfy.fyi` |
 | `io.nfy.fyi` | `example.io.nfy.fyi` |
 | `itsmy.nichesite.org` | `example.itsmy.nichesite.org` |
+
+## Minecraft SMP websites
+
+Use these domains for your Minecraft community?s HTML page.
+
+| `domain` value | Example website |
+| --- | --- |
+| `smp.rf.gd` | `example.smp.rf.gd` |
+| `smp.nfy.fyi` | `example.smp.nfy.fyi` |
+| `smp.gt.tc` | `example.smp.gt.tc` |
 
 ## Apply
 
@@ -36,7 +46,7 @@ Host your HTML page on one of four domains. Apply through a GitHub pull request.
 | --- | --- |
 | `name` | Your site's name |
 | `subdomain` | Enter just the first part of your address, such as `example`. |
-| `domain` | Copy one domain from the table above without a leading dot. |
+| `domain` | Copy one domain from either table above without a leading dot. |
 | `file` | The name of the HTML file you upload |
 
 This repository is public. Keep passwords, API keys and private information out of both files.
